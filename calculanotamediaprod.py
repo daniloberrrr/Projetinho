@@ -3,7 +3,7 @@ print(f'{titulo:^50}')
 Testeeeee
 nota1 = int(input("Digite asdfdsfsdffdsd primeirasdfsdfsdfsdfdsffds nota avaliada do produto pelo cliente: "))
 
-nota2 = int(issssssnput("Digite a segunfsdfsdfdssdfsdda nota avaliada do produto pelo cliente: "))
+nota2 = int(issssssnput("Digite a segunfsdfsdfdssdfdsfdffffffsdda nota avaliada do produto pelo cliente: "))
 fdfd
 nota3 = int(input("Digite a terceira nota avaliada do produto pelo cliente: "))
 
