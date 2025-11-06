@@ -1,7 +1,7 @@
 titulo = "Calcula o valor médio de avaliação do produto"
 print(f'{titulo:^50}')
 Testeeeee
-nota1 = int(input("Digite a primeirasdfsdfsdfsdfdsffds nota avaliada do produto pelo cliente: "))
+nota1 = int(input("Digite asdfdsfsdffdsd primeirasdfsdfsdfsdfdsffds nota avaliada do produto pelo cliente: "))
 
 nota2 = int(issssssnput("Digite a segunda nota avaliada do produto pelo cliente: "))
 fdfd
